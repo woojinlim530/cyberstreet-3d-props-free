@@ -5,7 +5,7 @@
 **4 game-ready, UV-unwrapped, PBR-textured cyberpunk 3D props (`.GLB`)** — centered on XZ, floor-aligned at `Y = 0`, decimated to `~20,000` triangles, and ready to drop straight into **Godot 4, Unity, Unreal Engine 5, Blender, and Three.js / WebGL**.
 
 - **Interactive 360° Live WebGL Preview:** [Spin all 4 models in your browser](https://woojinlim530.github.io/solo-founder-toolkit/cyberstreet-3d-props/)
-- **Full 30-Model Pro Pack (`.GLB` + `.OBJ` + `.MTL` + PBR Textures):** [Get CyberStreet 3D Pro on Gumroad ($19.20 with code `PH20` / $24 regular)](https://sellerprohq.gumroad.com/l/cyberstreet-3d-props-pro/PH20)
+- **Full 30-Model Pro Pack (`.GLB` + `.OBJ` + `.MTL` + PBR Textures):** [Gumroad ($19.20 with code `PH20` / $24 regular)](https://sellerprohq.gumroad.com/l/cyberstreet-3d-props-pro/PH20) · [Ko-fi Shop ($24)](https://ko-fi.com/s/62d24437e9)
 - **Free Gumroad Download (`$0+` PWYW):** [CyberStreet 3D Free Starter on Gumroad](https://sellerprohq.gumroad.com/l/cyberstreet-3d-props-free)
 
 ---
